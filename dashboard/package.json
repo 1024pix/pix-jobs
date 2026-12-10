@@ -7,7 +7,7 @@
     "author": "GIP Pix",
     "type": "commonjs",
     "engines": {
-        "node": "24.23.0"
+        "node": "26.14.0"
     },
     "scripts": {
         "start": "node node_modules/@pg-boss/dashboard/build/server.js"
